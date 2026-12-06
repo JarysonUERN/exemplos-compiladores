@@ -2,13 +2,8 @@
 
 Este repositório contém as atividades da segunda unidade da disciplina de Compiladores e Paradigmas, sobre análise léxica e análise sintática descendente.
 
-Requer `gfortran`.
-
-## Atividades
 
 ### Análise léxica (`Analise_lexica/`)
-
-Reconhecimento de listas de autores com expressão regular POSIX (`regcomp`/`regexec` da libc). Só roda em Linux ou WSL.
 
 ```
 cd Analise_lexica

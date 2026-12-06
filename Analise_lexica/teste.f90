@@ -1,4 +1,4 @@
-! Reconhecimento de listas de autores com regex POSIX (regcomp/regexec da libc).
+! Reconhecimento de listas de autores com regex POSIX (regcomp/regexec da libc)..
 ! Compilar: gfortran teste.f90 -o regex_autores
 ! Testado para Linux/glibc.
 program regex_autores

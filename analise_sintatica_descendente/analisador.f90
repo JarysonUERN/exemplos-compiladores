@@ -1,4 +1,4 @@
-! Analisador sintatico descendente recursivo (LL(1)) para a gramatica:
+! Analisador sintatico descendente recursivo para a gramatica:
 !   S  -> a [ A ] S'
 !   S' -> [ A ] S' | vazio
 !   A  -> B | S
